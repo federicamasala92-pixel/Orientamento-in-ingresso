@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: orientamento-in-ingresso
+    runtime: static
+    staticPublishPath: .
